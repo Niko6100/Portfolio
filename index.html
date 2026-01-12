@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — Ton Nom</title>
+  <meta name="description" content="Portfolio — Projets, services et contact." />
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Top bar -->
+  <header class="topbar">
+    <a class="brand" href="#top">Ton<span>Portfolio</span></a>
+
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#projets">Projets</a>
+      <a href="#services">Services</a>
+      <a href="#apropos">À propos</a>
+      <a class="btn small" href="#contact">Contact</a>
+    </nav>
+
+    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobileMenu" hidden>
+    <a href="#projets">Projets</a>
+    <a href="#services">Services</a>
+    <a href="#apropos">À propos</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- Hero -->
+  <main id="top">
+    <section class="hero">
+      <div class="heroContent">
+        <p class="badge">Disponible • Freelance / Studio</p>
+        <h1>Je crée des <span class="grad">assets 3D</span>, du contenu et des projets propres.</h1>
+        <p class="lead">
+          Présentation rapide : qui tu es, ce que tu fais (ex: modding, 3D, vidéo, dev, etc.).
+          Une phrase, simple, efficace.
+        </p>
+
+        <div class="ctaRow">
+          <a class="btn" href="#projets">Voir mes projets</a>
+          <a class="btn ghost" href="#contact">Me contacter</a>
+        </div>
+
+        <div class="socialRow">
+          <a class="pill" href="#" target="_blank" rel="noreferrer">TikTok</a>
+          <a class="pill" href="#" target="_blank" rel="noreferrer">YouTube</a>
+          <a class="pill" href="#" target="_blank" rel="noreferrer">Discord</a>
+          <a class="pill" href="#" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+
+      <div class="heroCard">
+        <div class="avatar" aria-hidden="true">🧩</div>
+        <div class="stats">
+          <div class="stat">
+            <div class="num" data-count="42">0</div>
+            <div class="label">Projets</div>
+          </div>
+          <div class="stat">
+            <div class="num" data-count="120">0</div>
+            <div class="label">Clients / commandes</div>
+          </div>
+          <div class="stat">
+            <div class="num" data-count="5">0</div>
+            <div class="label">Années</div>
+          </div>
+        </div>
+        <p class="mini">
+          Ajoute ici un mini résumé (spécialités, outils, style). Exemple :
+          Blender • Substance • FiveM • DaVinci Resolve.
+        </p>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projets" class="section">
+      <div class="sectionHead">
+        <h2>Projets</h2>
+        <p>Une sélection. Mets 6 cartes max, c’est plus clean.</p>
+      </div>
+
+      <div class="grid">
+        <!-- Card -->
+        <article class="card">
+          <div class="thumb">
+            <span>Image / Render</span>
+          </div>
+          <div class="cardBody">
+            <h3>Nom du projet</h3>
+            <p>2 lignes : ce que c’est + le résultat (perf, style, features...).</p>
+            <div class="tags">
+              <span>3D</span><span>FiveM</span><span>Optimisé</span>
+            </div>
+            <div class="cardActions">
+              <a class="link" href="#" target="_blank" rel="noreferrer">Voir</a>
+              <a class="link" href="#" target="_blank" rel="noreferrer">Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><span>Image / Render</span></div>
+          <div class="cardBody">
+            <h3>Nom du projet</h3>
+            <p>Courte description. Reste simple et “présentation”.</p>
+            <div class="tags">
+              <span>Véhicule</span><span>LOD</span><span>UV</span>
+            </div>
+            <div class="cardActions">
+              <a class="link" href="#">Voir</a>
+              <a class="link" href="#">Détails</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><span>Image / Render</span></div>
+          <div class="cardBody">
+            <h3>Nom du projet</h3>
+            <p>Ajoute une “valeur” : livré en 48h, optimisé, pack complet, etc.</p>
+            <div class="tags">
+              <span>Clothes</span><span>Textures</span><span>Pack</span>
+            </div>
+            <div class="cardActions">
+              <a class="link" href="#">Voir</a>
+              <a class="link" href="#">Acheter</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><span>Image / Render</span></div>
+          <div class="cardBody">
+            <h3>Nom du projet</h3>
+            <p>Une phrase. Le but : donner envie, pas raconter ta vie.</p>
+            <div class="tags">
+              <span>MLO</span><span>Props</span><span>Light</span>
+            </div>
+            <div class="cardActions">
+              <a class="link" href="#">Voir</a>
+              <a class="link" href="#">Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><span>Image / Render</span></div>
+          <div class="cardBody">
+            <h3>Nom du projet</h3>
+            <p>Tu peux mettre un “avant / après” en lien.</p>
+            <div class="tags">
+              <span>Conversion</span><span>Fix</span><span>Perf</span>
+            </div>
+            <div class="cardActions">
+              <a class="link" href="#">Voir</a>
+              <a class="link" href="#">Avant/Après</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><span>Image / Render</span></div>
+          <div class="cardBody">
+            <h3>Nom du projet</h3>
+            <p>Dernier projet de la grille. Propre.</p>
+            <div class="tags">
+              <span>Script</span><span>UI</span><span>Doc</span>
+            </div>
+            <div class="cardActions">
+              <a class="link" href="#">Voir</a>
+              <a class="link" href="#">Docs</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+      <div class="sectionHead">
+        <h2>Services</h2>
+        <p>Ce que tu proposes (clair + simple).</p>
+      </div>
+
+      <div class="grid three">
+        <div class="card soft">
+          <h3>Création 3D</h3>
+          <p>Props, véhicules, vêtements, pack complet, UV, textures.</p>
+          <ul class="list">
+            <li>Optimisation</li>
+            <li>LOD</li>
+            <li>Textures propres</li>
+          </ul>
+        </div>
+
+        <div class="card soft">
+          <h3>Conversion / Fix</h3>
+          <p>Conversion GTA / FiveM, corrections, collisions, meta.</p>
+          <ul class="list">
+            <li>Perf stable</li>
+            <li>Fix crash</li>
+            <li>Compat serveur</li>
+          </ul>
+        </div>
+
+        <div class="card soft">
+          <h3>Vidéo / Présentation</h3>
+          <p>Trailer produit, montage, rendu, showcase.</p>
+          <ul class="list">
+            <li>DaVinci Resolve</li>
+            <li>Format TikTok/Shorts</li>
+            <li>Branding</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="apropos" class="section">
+      <div class="sectionHead">
+        <h2>À propos</h2>
+        <p>Quelques lignes, pas un roman.</p>
+      </div>
+
+      <div class="about">
+        <div class="card soft">
+          <h3>Qui je suis</h3>
+          <p>
+            Mets ton texte ici. Exemple : “Je suis créateur 3D / moddeur,
+            spécialisé dans des assets optimisés et bien finis pour des projets sérieux.”
+          </p>
+          <p class="muted">
+            Outils : Blender, Substance, Photoshop, FiveM, DaVinci Resolve, etc.
+          </p>
+        </div>
+
+        <div class="card soft">
+          <h3>Stack / Skills</h3>
+          <div class="chips">
+            <span>Blender</span><span>Substance</span><span>UV</span><span>LOD</span>
+            <span>FiveM</span><span>DaVinci</span><span>Photoshop</span><span>Git</span>
+          </div>
+          <p class="muted">Ajoute ceux qui te ressemblent.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="sectionHead">
+        <h2>Contact</h2>
+        <p>Formulaire simple (il ouvre ton mail). Tu peux aussi mettre Discord.</p>
+      </div>
+
+      <div class="contact">
+        <form class="form card soft" id="contactForm">
+          <label>
+            Nom
+            <input name="name" placeholder="Ton nom" required />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" placeholder="ton@mail.com" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" placeholder="Dis-moi ce que tu veux faire…" required></textarea>
+          </label>
+          <button class="btn" type="submit">Envoyer</button>
+          <p class="muted tiny">Le bouton ouvre ton application mail (mailto:).</p>
+        </form>
+
+        <div class="card soft">
+          <h3>Infos</h3>
+          <p class="muted">
+            Email : <a class="link" href="mailto:tonmail@example.com">tonmail@example.com</a><br/>
+            Discord : <span class="mono">tonpseudo</span><br/>
+            Zone : France
+          </p>
+          <div class="ctaRow">
+            <a class="btn ghost" href="#" target="_blank" rel="noreferrer">Voir le Discord</a>
+            <a class="btn ghost" href="#" target="_blank" rel="noreferrer">Voir TikTok</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Ton Nom — Tous droits réservés.</p>
+      <a class="link" href="#top">Retour en haut ↑</a>
+    </footer>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
